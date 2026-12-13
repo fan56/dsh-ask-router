@@ -15,7 +15,7 @@
   "icon": "./icon.svg",
   "license": "MIT",
   "engines": {
-    "node": ">=22.19.0"
+    "node": "^24.22.3 || >=26.13.1"
   },
   "peerDependencies": {
     "@deepseek-ai/dsh": ">=0.2.0-rc.2"

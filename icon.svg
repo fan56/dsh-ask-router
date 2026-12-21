@@ -1,7 +1,18 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="5" cy="12" r="1.7"/>
-  <path d="M6.7 12h1.8c2.8 0 3-5 6-5h2"/>
-  <path d="m14.5 4.5 2.5 2.5-2.5 2.5"/>
-  <path d="M8.5 12c3 0 3 5 6 5h2"/>
-  <path d="m14.5 14.5 2.5 2.5-2.5 2.5"/>
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ask-router-top" x1="10" y1="18" x2="29" y2="10" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FE3D6" />
+      <stop offset="1" stop-color="#2297D6" />
+    </linearGradient>
+    <linearGradient id="ask-router-bottom" x1="10" y1="18" x2="29" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69C4FF" />
+      <stop offset="1" stop-color="#5368F0" />
+    </linearGradient>
+  </defs>
+  <path d="M10.5 18H13.5C17.2 18 17.8 11 22.2 11H27.5" stroke="url(#ask-router-top)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24.2 7.5L28 11L24.2 14.5" stroke="#2297D6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13.5 18C17.2 18 17.8 25 22.2 25H27.5" stroke="url(#ask-router-bottom)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24.2 21.5L28 25L24.2 28.5" stroke="#5368F0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="8.5" cy="18" r="3.4" fill="#4FE3D6" />
+  <circle cx="8.5" cy="18" r="1.4" fill="#FFFFFF" />
 </svg>

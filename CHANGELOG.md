@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+### Changed
+- Switch license from MIT to Apache 2.0-NC (source-available, No Claude exclusion; see LICENSE).
+
 ## 0.9.1 (2026-12-15)
 
 ### Changed

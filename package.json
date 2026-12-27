@@ -1,6 +1,6 @@
 {
   "name": "@aiwayds/dsh-ask-router",
-  "version": "0.9.1",
+  "version": "0.10.0",
   "description": "Ask-user questions pop on every bound surface at once — first answer wins.",
   "keywords": [
     "dsh",
@@ -18,7 +18,7 @@
     "node": "^24.22.3 || >=26.13.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh": ">=0.3.0-rc.1 <0.4.0"
+    "@deepseek-ai/dsh": ">=0.4.0-rc.1 <0.5.0"
   },
   "files": [
     "lib",
@@ -40,8 +40,8 @@
     "smoke": "node scripts/smoke-boot.mjs"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.2.0",
-    "@deepseek-ai/dsh-user-questions": "0.3.0-rc.2",
+    "@deepseek-ai/cordis": "4.3.0",
+    "@deepseek-ai/dsh-user-questions": "0.4.0-rc.1",
     "@types/node": "^24.0.0",
     "typescript": "~5.9.0"
   },
